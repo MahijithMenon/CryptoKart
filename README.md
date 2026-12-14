@@ -33,7 +33,7 @@ All features below are implemented in the code in this repository.
 ### Not implemented (future work)
 
 - Creator royalties on resales (for example via ERC-2981). Only the flat listing fee exists today.
-- Automated tests for the marketplace contract (the repository currently contains only Hardhat's default sample test).
+- Automated tests for the marketplace contract. `test/sample-test.js` is Hardhat's unmodified template test (for a `Greeter` contract that does not exist here), so `npx hardhat test` currently fails; the contract itself compiles cleanly.
 
 ## Project structure
 
@@ -82,12 +82,13 @@ Edit `.env` with your own values (see the comments in `.env.example`):
 
 `.env` is git-ignored. Never commit it, and never use a wallet that holds real funds.
 
-### 3. Compile and test the contract
+### 3. Compile the contract
 
 ```bash
 npx hardhat compile
-npx hardhat test
 ```
+
+(`npx hardhat test` is wired up, but the only test file is the unmodified Hardhat template and does not apply to this contract; see *Not implemented* above.)
 
 ### 4. Deploy the contract
 
