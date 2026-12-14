@@ -43,3 +43,9 @@ typechain
 
 #Hardhat files
 cache
+
+# Secrets / local environment (never commit these)
+.secret
+.env
+.env*
+!.env.example

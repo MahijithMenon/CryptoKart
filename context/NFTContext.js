@@ -6,8 +6,7 @@ import axios from 'axios';
 import { MarketAddress, MarketAddressABI } from './constants';
 
 const client = new NFTStorage({
-  token:
-    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkaWQ6ZXRocjoweDdFYkE3ODVCOTFCMTYwNjFGNDA5MTEzNzc3OUY0MjFFY2RiNTk2MDciLCJpc3MiOiJuZnQtc3RvcmFnZSIsImlhdCI6MTY2MjY0NjcyMTU3MCwibmFtZSI6Ik5GVCBTdG9yYWdlIn0.vQRU-vilejQgQ-3YE0Ym5Zm_bKNuB86PbKxvKdRblH8',
+  token: process.env.NEXT_PUBLIC_NFT_STORAGE_TOKEN,
 });
 
 const fetchContract = (signerOrProvider) =>
